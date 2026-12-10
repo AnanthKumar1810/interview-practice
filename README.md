@@ -1,5 +1,11 @@
 # InterviewPractice
 
+## Review the project
+
+**Take one interview practice question.** Follow the local app and PostgreSQL setup. Create a local account, open a practice question and inspect the saved session. The optional code runner has its own setup.
+
+[Run the app](#run-the-app) · [Verification](VERIFICATION.md)
+
 One learner, one DSA problem, twenty minutes. Read, explain, code, answer a follow-up, and review saved evidence.
 
 **Implemented and locally verified. No deployment or GitHub push has been performed for this project.** The interview/discussion flow works without a model or execution worker. Code evaluation requires the separately configured Docker worker described below.
